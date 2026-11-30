@@ -1,4 +1,4 @@
-# ⚡ Electric Vehicle (EV) Market Performance & Insights
+ Electric Vehicle (EV) Market Performance & Insights
 
 [![Tableau Public](https://img.shields.io/badge/Tableau_Public-Live_Interactive_Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/harshita.gupta3794/viz/EV_Market_Performance_Insights_17959615440310/EVMarketPerformanceInsights?publish=yes)
 [![Dataset](https://img.shields.io/badge/Dataset-199%2C999_EV_Records-2ea44f?style=for-the-badge&logo=databricks&logoColor=white)](file:///EV_Market_Cleaned.csv)
@@ -8,7 +8,7 @@ An executive-grade automotive market intelligence suite and interactive Tableau 
 
 ---
 
-## 📊 Live Dashboard Preview
+ Live Dashboard Preview
 
 [![View Dashboard on Tableau Public](assets/dashboard_preview.jpg)](https://public.tableau.com/app/profile/harshita.gupta3794/viz/EV_Market_Performance_Insights_17959615440310/EVMarketPerformanceInsights?publish=yes)
 
@@ -16,7 +16,7 @@ An executive-grade automotive market intelligence suite and interactive Tableau 
 
 ---
 
-## 🎯 Executive Business Objective
+ Executive Business Objective
 Designed for **Emily Johnson, Global EV Strategy Director**, to empower data-driven decisions:
 1. **Identify High-Growth Vehicle Segments**: Pinpoint consumer demand dynamics across 15 vehicle categories.
 2. **Evaluate Battery Chemistry Adoption**: Track market penetration across 5 key battery chemistries (LFP, NMC, NCA, Sodium-Ion, Solid-State).
@@ -25,7 +25,7 @@ Designed for **Emily Johnson, Global EV Strategy Director**, to empower data-dri
 
 ---
 
-## 📈 Key Performance Indicators (Executive Summary)
+ Key Performance Indicators (Executive Summary)
 
 | Metric | Value | Business Insight |
 | :--- | :---: | :--- |
@@ -38,7 +38,7 @@ Designed for **Emily Johnson, Global EV Strategy Director**, to empower data-dri
 
 ---
 
-## 📊 Visualizations Walkthrough
+ Visualizations Walkthrough
 
 1. **EV Category Performance & Distribution (Vertical Bar Chart)**
    - Ranks model counts across all 15 vehicle categories.
@@ -71,7 +71,7 @@ Designed for **Emily Johnson, Global EV Strategy Director**, to empower data-dri
 
 ---
 
-## 📁 Repository Structure & Deliverables
+ Repository Structure & Deliverables
 
 ```text
 ├── assets/
@@ -89,7 +89,7 @@ Designed for **Emily Johnson, Global EV Strategy Director**, to empower data-dri
 
 ---
 
-## 🚀 How to Run & Explore
+ How to Run & Explore
 
 ### 1. View Live Online (Tableau Public)
 Direct link: [EV Market Performance & Insights on Tableau Public](https://public.tableau.com/app/profile/harshita.gupta3794/viz/EV_Market_Performance_Insights_17959615440310/EVMarketPerformanceInsights?publish=yes)
@@ -102,6 +102,6 @@ Open `EV_Market_Performance_Insights.twbx` in **Tableau Desktop** or **Tableau P
 
 ---
 
-## 👩‍💻 Author
+ Author
 **Harshita Gupta**  
 - Tableau Public Profile: [@harshita.gupta3794](https://public.tableau.com/app/profile/harshita.gupta3794)
