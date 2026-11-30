@@ -1,0 +1,18 @@
+# Tableau temporary and lock files
+~*
+*.twbr
+*.tmp
+
+# Logs
+hyperd.log
+*.log
+
+# Large archive files (keep repo lightweight; can be attached to GitHub Releases)
+*.zip
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
